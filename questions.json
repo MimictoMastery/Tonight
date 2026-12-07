@@ -1,0 +1,26 @@
+
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "La, la, la...",
+      "answers": [
+        {
+          "id": "A",
+          "text": "Whatever.",
+          "weight": 90
+        },
+        {
+          "id": "B",
+          "text": "It doesn't matter.",
+          "weight": 7
+        },
+        {
+          "id": "C",
+          "text": "Oh, well.",
+          "weight": 3
+        }
+      ]
+    }
+  ]
+}
